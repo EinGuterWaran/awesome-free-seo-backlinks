@@ -1,8 +1,8 @@
-# Awesome Free SEO Backlinks: 182 Free Directory Submission Sites & Startup Directories (2026)
+# Awesome Free SEO Backlinks: 171 Free Directory Submission Sites & Startup Directories (2026)
 
-A curated list of **182 free backlink sources** to build high-quality backlinks, boost your Domain Rating (DR), and improve Google rankings, including **high DA directory submission sites, AI tool directories, SaaS review platforms, and startup launch sites**. Every entry is sorted by Domain Rating and marked **dofollow or nofollow** where verified, so you can prioritize the links that actually move the needle for your off-page SEO.
+A curated list of **171 free backlink sources** to build high-quality backlinks, boost your Domain Rating (DR), and improve Google rankings, including **high DA directory submission sites, AI tool directories, SaaS review platforms, and startup launch sites**. Every entry is sorted by Domain Rating and marked **dofollow or nofollow** where verified, so you can prioritize the links that actually move the needle for your off-page SEO.
 
-![Sources](https://img.shields.io/badge/sources-182-blue) ![Dofollow](https://img.shields.io/badge/dofollow-87-brightgreen) ![DR 90+](https://img.shields.io/badge/DR%2090%2B-16-orange) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4) ![Last checked](https://img.shields.io/badge/last%20checked-2026-12-15-informational)
+![Sources](https://img.shields.io/badge/sources-171-blue) ![Dofollow](https://img.shields.io/badge/dofollow-85-brightgreen) ![DR 90+](https://img.shields.io/badge/DR%2090%2B-16-orange) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4) ![Last checked](https://img.shields.io/badge/last%20checked-2026-12-15-informational)
 
 **Last checked: 2026-12-15.** Submission URLs are re-checked monthly by an [automated audit](.github/workflows/monthly-link-audit.yml), and broken or changed entries are reviewed by a maintainer. DR values are contributor-reported and not re-measured on that date. See [How we verify](CONTRIBUTING.md#how-entries-are-verified).
 
@@ -190,8 +190,6 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Tiny Startups | 45 | AI, Launch Platform, Software | ✅ dofollow | – | [Submit](https://tally.so/r/wMzP8X) |
 | B2BMAP | 43 | General | ❔ unverified | – | [Submit](https://b2bmap.com/business-listing) |
 | Marsx | 43 | AI | ✅ dofollow | – | [Submit](https://marsx.dev/ai-startups/) |
-| blogs.findermaster.com | 41 | General | ❔ unverified | – | [Submit](https://blogs.findermaster.com) |
-| Finder Master Blogs | 40 | General | ❔ unverified | – | [Submit](https://articlesexplore.findermaster.com/post-an-article-steps.php) |
 
 ---
 
@@ -203,16 +201,12 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Alpha Digits | 39 | Apps | ✅ dofollow | – | [Submit](https://alphadigits.com/submit-app-for-review/) |
 | Startup Buffer | 39 | General, Software | ❔ unverified | – | [Submit](https://startupbuffer.com/site/submit) |
 | Yaatd | 39 | AI, General, Software | ➖ nofollow | Free plan: nofollow link, ~90-day queue. Dofollow is paid ($49+) | [Submit](https://yaatd.com/submit/) |
-| Advertise Era Articles | 38 | General | ❔ unverified | – | [Submit](https://articlevisit.advertiseera.com/post-an-article.php) |
 | Discover Cloud | 38 | General | ✅ dofollow | – | [Submit](https://www.discovercloud.com/campaign) |
-| story.wallclassifieds.com | 38 | General | ❔ unverified | – | [Submit](https://story.wallclassifieds.com) |
-| Yookalo Articles | 38 | General | ❔ unverified | – | [Submit](https://blogpeople.yookalo.com/post-an-article-steps.php) |
 | Cipinet | 37 | General | ❔ unverified | – | [Submit](https://www.cipinet.com/suggest.php?action=addlink) |
 | ctrl alt | 37 | Software | ✅ dofollow | – | [Submit](https://ctrlalt.cc/) |
 | DebutPin | 37 | Software, Startup | ✅ dofollow | Free plan needs a backlink to DebutPin on your own site (verified weekly). Free account (login) required. Maker-submitted | [Submit](https://debutpin.com/submit) |
 | Project Hunt | 37 | Software | ✅ dofollow | – | [Submit](https://projecthunt.me/) |
 | 9sites | 36 | General, Software | ✅ dofollow | Free 'Regular Links' option; premium is $15.95 | [Submit](https://9sites.net/addurl.php) |
-| H1ad | 36 | General | ❔ unverified | – | [Submit](https://articlesprocess.h1ad.com/submit-an-article-process.php) |
 | AI Findy | 35 | AI | ✅ dofollow | – | [Submit](https://aifindy.com/contacto/publica-tu-ia-en-aifindy/) |
 | Open Future | 35 | AI | ➖ nofollow | – | [Submit](https://openfuture.ai/submit-tool) |
 | Robin Good | 35 | Blog, Software | ❔ unverified | – | [Submit](https://tools.robingood.com/#) |
@@ -238,18 +232,15 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Cuspera | 29 | Software | ❔ unverified | – | [Submit](https://docs.google.com/forms/d/e/1FAIpQLSfWRgf6b8sNZnZj-0Je60H-5J5pHmYkM8uDgiFQi5Wfuzx7Xg/viewform?vc=0&c=0&w=1) |
 | DevPages | 29 | Software | ✅ dofollow | – | [Submit](https://www.devpages.io/submit-a-tool) |
 | eSideHustles | 29 | General, Software | ➖ nofollow | – | [Submit](https://esidehustles.com/submit-a-resource/) |
-| Startup Dope | 29 | Software, Startup | ❔ unverified | – | [Submit](https://onboarding.startupdope.com/product-submission-form/) |
 | ToolTrove | 29 | AI | ❔ unverified | Formerly Anyfp (renamed). Free listing, manual review | [Submit](https://tooltrove.net/submit) |
 | IndieHackerStacks | 28 | General, Software | ✅ dofollow | – | [Submit](https://indiehackerstacks.com/me/products/-1) |
 | Toolfolio | 28 | Software | ❔ unverified | Old submit URL redirected. Free route unconfirmed | [Submit](https://toolfolio.com/) |
 | EuroAlternative | 27 | – | ✅ dofollow | Free account required | [Submit](https://euroalternative.eu/submit) |
 | Roozna | 26 | General | ✅ dofollow | – | [Submit](https://roozna.com/en/post-a-new-business) |
-| Startup Roulette | 26 | Startup | ✅ dofollow | – | [Submit](https://startuproulette.com/promote-my-startup) |
 | TipSeason | 26 | AI | ✅ dofollow | – | [Submit](https://tipseason.com/ai-tools/submit-free) |
 | Fiddy | 25 | Startup | ❔ unverified | – | [Submit](https://httboqu3t5a.typeform.com/to/nmt9wTHk?typeform-source=fiddy.co) |
 | Link Directory Listings | 25 | General | ❔ unverified | Free review can take weeks or months; $3 priority option | [Submit](https://linkdirectorylistings.org/submit-site/) |
 | Promptzone | 25 | – | ✅ dofollow | – | [Submit](https://www.promptzone.com/new) |
-| Startup Stage | 25 | Startup | ❔ unverified | – | [Submit](https://startupstage.app/startups/new) |
 | Bestwebsite | 24 | General | ✅ dofollow | – | [Submit](https://bestwebsites.info/en/submit) |
 | Startup88 | 24 | Startup | ➖ nofollow | Conflicting DR values (88 and 24) were listed; DR unverified. Typeform form | [Submit](https://startup88.typeform.com/to/CRjWqM?typeform-source=startup88.com) |
 | Startups.fyi | 24 | Startup | ✅ dofollow | Revenue disclosure required | [Submit](https://tally.so/r/3lOGLk) |
@@ -274,7 +265,6 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | The AI Navigator | 13 | AI | ✅ dofollow | – | [Submit](https://www.theainavigator.com/submit-an-ai-tool) |
 | BroUseAI | 12 | AI | ✅ dofollow | – | [Submit](https://www.brouseai.com/submission/ai) |
 | Taalk | 12 | Startup | ❔ unverified | – | [Submit](https://taalk.com/submit-startup/) |
-| The AI Warehouse | 12 | AI | ❔ unverified | – | [Submit](https://inside.thewarehouse.ai/submissions) |
 | Startup Sea | 11 | Startup | ✅ dofollow | – | [Submit](http://www.startupsea.com/p/submit-startup.html) |
 | AI Marketing Directory | 10 | AI | ✅ dofollow | – | [Submit](https://www.aimarketing.directory/submit) |
 | FeedMyStartup | 10 | Startup | ✅ dofollow | – | [Submit](https://feedmystartup.com/submit-your-startup/) |
@@ -290,7 +280,6 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Next Gen Tools | 9 | Software | ❔ unverified | Dofollow advertised as paid (€75). Free listing link type unverified | [Submit](https://nextgentools.me/submit-your-tool) |
 | LitedAI | 8 | AI | ✅ dofollow | – | [Submit](https://www.listedai.co/submit) |
 | ProfitHunt | 8 | Startup | ✅ dofollow | Revenue disclosure required | [Submit](https://docs.google.com/forms/d/e/1FAIpQLSdcuIN_dg9Xes5f9kCXb-C_Th3DYJGKWafaBgXgZY7tcJxXMw/viewform) |
-| AIGeneration | 4.9 | AI | ✅ dofollow | – | [Submit](https://www.theaigeneration.com/add/) |
 | AI Tools Up | 4.6 | AI | ✅ dofollow | – | [Submit](https://tally.so/r/nPpyBV) |
 
 ---
@@ -305,10 +294,13 @@ These sources were open before but could not be used on 2026-12-15. They are kep
 | Ben's Bites | 45 | Software | ❔ unverified | Submission page now redirects to the newsletter home page; no submission form found | [Link](https://news.bensbites.com/submit) |
 | Paggu | 35 | General | ✅ dofollow | Startup submissions paused by the owner (confirmed 2026-12-15) | [Link](https://www.paggu.com/submit-your-startup/) |
 | AI Tool Guru | 30 | AI | ✅ dofollow | HTTP 522 (origin timed out) on 2026-12-15, re-check | [Link](https://aitoolguru.com/submit-ai-tool) |
+| Startup Roulette | 26 | Startup | ✅ dofollow | TLS certificate error in the browser on 2026-12-15, re-check | [Link](https://startuproulette.com/promote-my-startup) |
+| Startup Stage | 25 | Startup | ❔ unverified | Domain has no web address records (DNS) on 2026-12-15, re-check | [Link](https://startupstage.app/startups/new) |
 | 1 webs directory | 18 | General | ✅ dofollow | HTTP 522 (origin timed out) on 2026-12-15, re-check | [Link](https://www.1websdirectory.com/) |
 | WebsURL | 15 | General | ✅ dofollow | Free submissions temporarily paused; only paid options open (confirmed 2026-12-15) | [Link](https://www.websurl.com/submit) |
 | AI Tools Guide | 11 | AI | ✅ dofollow | Directory shows a 'temporarily paused' notice (HTTP 503, 2026-12-15) | [Link](https://aitoolsguide.com/contact/) |
 | Human or Not | 8 | AI | ✅ dofollow | Whole site returned HTTP 404 on 2026-12-15 | [Link](https://www.humanornot.co/submit-tool) |
+| AIGeneration | 4.9 | AI | ✅ dofollow | WordPress fatal error (HTTP 500) on 2026-12-15, re-check | [Link](https://www.theaigeneration.com/add/) |
 
 ---
 
