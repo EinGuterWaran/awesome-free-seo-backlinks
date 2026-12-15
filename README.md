@@ -145,7 +145,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Express Business Directory | 62 | General | ❔ unverified | – | [Submit](https://www.expressbusinessdirectory.com/sign-in/) |
 | Fyple | 62 | General | ❔ unverified | US businesses only | [Submit](https://www.fyple.com/) |
 | Marketing Internet Directory | 61 | General | ❔ unverified | – | [Submit](https://www.marketinginternetdirectory.com/submit.php) |
-| Awesome Tools | 60 | AI, SaaS, Software | ✅ dofollow | Free tier needs DR 20+, 30+ referring domains, 200+ monthly visits or 100+ ranking keywords, plus a visible Awesome Tools badge link. DR 60 per site (Dec 2026) | [Submit](https://awesome.tools/submit?ref=awesomegh) |
+| Awesome Tools | 60 | AI, SaaS, Software | ✅ dofollow | Free tier needs DR 20+, 30+ referring domains, 200+ monthly visits or 100+ ranking keywords, plus a visible Awesome Tools badge link. DR 60 per site (Dec 2026) | [Submit](https://awesome.tools/submit?via=janu) |
 
 ---
 
