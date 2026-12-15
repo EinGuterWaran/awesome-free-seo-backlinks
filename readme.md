@@ -146,7 +146,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Express Business Directory | 62 | General, New |  | [Submit](https://www.expressbusinessdirectory.com/sign-in/) |
 | Fyple | 62 | Biz info, General, New, US only |  | [Submit](https://www.fyple.com/) |
 | Marketing Internet Directory | 61 | General |  | [Submit](https://www.marketinginternetdirectory.com/submit.php) |
-| Awesome Tools | 60 | AI, SaaS, Software, badge | ✅ dofollow | [Submit](https://awesome.tools/submit) |
+| Awesome Tools | 60 | AI, SaaS, Software, badge | ✅ dofollow | [Submit](https://awesome.tools/submit?ref=awesomegh) |
 
 ---
 
