@@ -1,0 +1,35 @@
+name: Report a broken or wrong entry
+description: A listed source is dead, paused, paid-only or has the wrong link type.
+labels: ["entry-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to report problems with an **existing** entry. To add a new source, please open a pull request instead. Requests to list your own product will be closed.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Site is dead or no longer operational
+        - Submissions are paused or closed
+        - Free option no longer exists (paid only)
+        - Submission URL is wrong or moved
+        - Dofollow / nofollow is wrong
+        - Extra requirements are not listed
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links, dates and what you saw. For link type, include a public listing URL and the `rel` value.
+    validations:
+      required: true

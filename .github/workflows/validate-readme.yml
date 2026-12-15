@@ -1,0 +1,54 @@
+name: Validate README
+
+# Runs on every pull request. Uses `pull_request` (NOT `pull_request_target`),
+# a read-only token and no secrets. The validator and tests are taken from the
+# trusted base branch; only the pull request's README.md is read as data, so
+# submitted code is never executed.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out trusted base (scripts and tests)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          path: trusted
+          persist-credentials: false
+
+      - name: Check out the pull request README (data only)
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests (trusted code)
+        working-directory: trusted
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate README of the pull request
+        if: github.event_name == 'pull_request'
+        run: python trusted/scripts/validate_readme.py --readme pr/README.md --base-readme trusted/README.md
+
+      - name: Validate README on main
+        if: github.event_name == 'push'
+        run: python trusted/scripts/validate_readme.py --readme trusted/README.md

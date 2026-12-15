@@ -1,0 +1,58 @@
+name: Monthly link audit
+
+# Checks every submission URL in the README, retries transient failures, writes
+# a readable report and creates or updates ONE tracking issue. It never edits
+# the README and never deletes entries. Runs only from the default branch.
+on:
+  schedule:
+    - cron: "17 5 1 * *" # 05:17 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      issues: write # only to update the single audit issue
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --disable-pip-version-check "requests>=2.32,<3"
+
+      - name: Check all submission URLs
+        run: python scripts/check_links.py --json audit.json --markdown audit.md --workers 8 --timeout 25 --retries 2
+
+      - name: Show report in the job summary
+        if: always()
+        run: |
+          if [ -f audit.md ]; then cat audit.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Upload full results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-audit
+          path: |
+            audit.json
+            audit.md
+          retention-days: 90
+
+      - name: Create or update the single audit issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_audit_issue.py audit.md audit.json

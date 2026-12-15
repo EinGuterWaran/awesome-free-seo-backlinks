@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add a new source
+    url: https://github.com/EinGuterWaran/awesome-free-seo-backlinks/blob/main/CONTRIBUTING.md
+    about: New sources are added through a pull request. Please read the contribution guidelines first.
