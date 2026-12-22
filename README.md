@@ -280,7 +280,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Next Gen Tools | 9 | Software | ❔ unverified | Dofollow advertised as paid (€75). Free listing link type unverified | [Submit](https://nextgentools.me/submit-your-tool) |
 | LitedAI | 8 | AI | ✅ dofollow | – | [Submit](https://www.listedai.co/submit) |
 | ProfitHunt | 8 | Startup | ✅ dofollow | Revenue disclosure required | [Submit](https://docs.google.com/forms/d/e/1FAIpQLSdcuIN_dg9Xes5f9kCXb-C_Th3DYJGKWafaBgXgZY7tcJxXMw/viewform) |
-| FinderLaunch | 6 | Launch Platform | ✅ dofollow | Account required; free launch goes live 7+ days after submitting | [Submit](https://finderlaunch.com/dashboard/products/new) |
+| FinderLaunch | 6 | Launch Platform | ✅ dofollow | Account required; free launch goes live 65+ days after submitting | [Submit](https://finderlaunch.com/dashboard/products/new) |
 | AI Tools Up | 4.6 | AI | ✅ dofollow | – | [Submit](https://tally.so/r/nPpyBV) |
 
 ---
