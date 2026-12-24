@@ -1,8 +1,8 @@
-# Awesome Free SEO Backlinks: 171 Free Directory Submission Sites & Startup Directories (2026)
+# Awesome Free SEO Backlinks: 172 Free Directory Submission Sites & Startup Directories (2026)
 
-A curated list of **171 free backlink sources** to build high-quality backlinks, boost your Domain Rating (DR), and improve Google rankings, including **high DA directory submission sites, AI tool directories, SaaS review platforms, and startup launch sites**. Every entry is sorted by Domain Rating and marked **dofollow or nofollow** where verified, so you can prioritize the links that actually move the needle for your off-page SEO.
+A curated list of **172 free backlink sources** to build high-quality backlinks, boost your Domain Rating (DR), and improve Google rankings, including **high DA directory submission sites, AI tool directories, SaaS review platforms, and startup launch sites**. Every entry is sorted by Domain Rating and marked **dofollow or nofollow** where verified, so you can prioritize the links that actually move the needle for your off-page SEO.
 
-![Sources](https://img.shields.io/badge/sources-171-blue) ![Dofollow](https://img.shields.io/badge/dofollow-85-brightgreen) ![DR 90+](https://img.shields.io/badge/DR%2090%2B-16-orange) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4) ![Last checked](https://img.shields.io/badge/last%20checked-2026-12-15-informational)
+![Sources](https://img.shields.io/badge/sources-172-blue) ![Dofollow](https://img.shields.io/badge/dofollow-86-brightgreen) ![DR 90+](https://img.shields.io/badge/DR%2090%2B-16-orange) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4) ![Last checked](https://img.shields.io/badge/last%20checked-2026-12-15-informational)
 
 **Last checked: 2026-12-15.** Submission URLs are re-checked monthly by an [automated audit](.github/workflows/monthly-link-audit.yml), and broken or changed entries are reviewed by a maintainer. DR values are contributor-reported and not re-measured on that date. See [How we verify](CONTRIBUTING.md#how-entries-are-verified).
 
@@ -220,6 +220,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | AIGCLIST | 31 | AI | ➖ nofollow | – | [Submit](https://docs.google.com/forms/d/e/1FAIpQLSdg8qIBAmcvsiOz0j0j-JAdoo_ctKL27jGrttykmAclrTbbYA/viewform) |
 | Saas Po | 31 | SaaS, Software | ➖ nofollow | – | [Submit](https://www.saaspo.com/submit) |
 | onemilliondirectory | 30 | General | ➖ nofollow | – | [Submit](https://www.onemilliondirectory.com/submit) |
+| SecTools | 30 | Software | ✅ dofollow | Free. Security tools only. Our badge on your homepage | [Submit](https://sectools.dev/submit) |
 | What the AI | 30 | AI | ✅ dofollow | – | [Submit](https://whattheai.tech/submit) |
 
 ---
