@@ -162,6 +162,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Directory Web Promotion | 55 | General | ✅ dofollow | – | [Submit](https://promotebusinessdirectory.com/submit.php) |
 | FreeOnline | 55 | Apps, Software | ➖ nofollow | – | [Submit](https://www.freeonline.org/segnala-un-sito/) |
 | Landing My Cloud Media | 55 | AI, SaaS, Software | ❔ unverified | – | [Submit](https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html) |
+| RankInPublic | 55 | Launch Platform, SaaS, Software | ✅ dofollow | Free instant nofollow; free permanent dofollow via badge or social mention; keyless Agent API (`/api/agent/submit`) | [Submit](https://rankinpublic.xyz/agents) |
 | SpotSaaS | 54 | SaaS, Software | ✅ dofollow | – | [Submit](https://www.spotsaas.com/get-listed) |
 | FiveTaco | 53 | SaaS, Software | ✅ dofollow | – | [Submit](https://fivetaco.com/submit) |
 | Free PR Web Directory | 53 | General | ✅ dofollow | – | [Submit](https://www.freeprwebdirectory.com/submit.php) |
