@@ -263,6 +263,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Site-Plus | 18 | General | ✅ dofollow | – | [Submit](https://www.sites-plus.com/submit?c=96&LINK_TYPE=9) |
 | The Elf Directory | 18 | – | ✅ dofollow | – | [Submit](https://elf08.com/submit) |
 | The AI Navigator | 13 | AI | ✅ dofollow | – | [Submit](https://www.theainavigator.com/submit-an-ai-tool) |
+| FinderLaunch | 13 | Launch Platform | ✅ dofollow | Account required | [Submit](https://finderlaunch.com/dashboard/products/new) |
 | BroUseAI | 12 | AI | ✅ dofollow | – | [Submit](https://www.brouseai.com/submission/ai) |
 | Taalk | 12 | Startup | ❔ unverified | – | [Submit](https://taalk.com/submit-startup/) |
 | Startup Sea | 11 | Startup | ✅ dofollow | – | [Submit](http://www.startupsea.com/p/submit-startup.html) |
