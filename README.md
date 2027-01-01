@@ -111,6 +111,7 @@ Backlinks remain one of the strongest ranking signals in Google's algorithm. Sub
 | Getlatka | 72 | Software | ✅ dofollow | – | [Submit](https://getlatka.com/saas-companies) |
 | Linkcentre | 72 | General | ✅ dofollow | – | [Submit](http://linkcentre.com/) |
 | SaaSHub | 72 | Software | ➖ nofollow | DR from the merged duplicate entry; unverified | [Submit](https://www.saashub.com/submit) |
+| AffiliList | 30+ | SaaS / Affiliate | Dofollow | SaaS Affiliate Directory | [Submit](https://www.affililist.com/submit) |
 | Techbehemoths | 72 | General, Software | ✅ dofollow | – | [Submit](https://techbehemoths.com/companies/get-listed) |
 | Viesearch | 72 | General, Software | ❔ unverified | – | [Submit](https://viesearch.com/submit) |
 | Featured Customers | 71 | B2B, SaaS, Software | ✅ dofollow | – | [Submit](https://www.featuredcustomers.com/) |
